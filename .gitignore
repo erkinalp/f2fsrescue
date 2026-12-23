@@ -1,0 +1,9 @@
+bin/
+*.o
+*.dmp
+*.bak
+*.blocks.*.bak
+.cp.bak
+__pycache__/
+*.pyc
+/tmp/
